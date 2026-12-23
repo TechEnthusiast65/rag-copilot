@@ -1,0 +1,285 @@
+[
+  {
+    "question": "Which ghostscript version do I need?",
+    "pages": [
+      5
+    ],
+    "expect": [
+      "5.10"
+    ],
+    "type": "exact"
+  },
+  {
+    "question": "What is the minimum version of the tetex package mentioned?",
+    "pages": [
+      5
+    ],
+    "expect": [
+      "0.9-6"
+    ],
+    "type": "exact"
+  },
+  {
+    "question": "Which Red Hat release is mentioned as a source of tetex?",
+    "pages": [
+      5
+    ],
+    "expect": [
+      "5.2"
+    ],
+    "type": "exact"
+  },
+  {
+    "question": "How many times should pdflatex be run on the main file?",
+    "pages": [
+      5
+    ],
+    "expect": [
+      "three"
+    ],
+    "type": "exact"
+  },
+  {
+    "question": "Where can acroread be downloaded?",
+    "pages": [
+      5
+    ],
+    "expect": [
+      "adobe"
+    ],
+    "type": "fact"
+  },
+  {
+    "question": "Which package helps if I want to send documents by fax?",
+    "pages": [
+      5
+    ],
+    "expect": [
+      "efax"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "question": "What problem can some versions of acroread cause?",
+    "pages": [
+      5
+    ],
+    "expect": [
+      "too complex"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "question": "Which command turns file.pdf into a PostScript file?",
+    "pages": [
+      6
+    ],
+    "expect": [
+      "pswrite"
+    ],
+    "type": "exact"
+  },
+  {
+    "question": "What command sends a fax?",
+    "pages": [
+      6
+    ],
+    "expect": [
+      "fax send"
+    ],
+    "type": "exact"
+  },
+  {
+    "question": "What must be inserted into the fax script to fax PDF files directly?",
+    "pages": [
+      6
+    ],
+    "expect": [
+      "%PDF"
+    ],
+    "type": "exact"
+  },
+  {
+    "question": "Which file do I copy to start my main document?",
+    "pages": [
+      6
+    ],
+    "expect": [
+      "template.tex"
+    ],
+    "type": "fact"
+  },
+  {
+    "question": "What line adds the first chapter to document.tex?",
+    "pages": [
+      6
+    ],
+    "expect": [
+      "include{document_chapter1}"
+    ],
+    "type": "exact"
+  },
+  {
+    "question": "Which tool does the document suggest for spell-checking?",
+    "pages": [
+      6
+    ],
+    "expect": [
+      "ispell"
+    ],
+    "type": "fact"
+  },
+  {
+    "question": "How can I look for typos from the terminal?",
+    "pages": [
+      6
+    ],
+    "expect": [
+      "ispell"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "question": "What kind of file does the latex command produce?",
+    "pages": [
+      7
+    ],
+    "expect": [
+      "dvi"
+    ],
+    "type": "fact"
+  },
+  {
+    "question": "What does device-independent refer to?",
+    "pages": [
+      7
+    ],
+    "expect": [
+      "dvi"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "question": "Which driver is given as an example for converting dvi files?",
+    "pages": [
+      7
+    ],
+    "expect": [
+      "dvips"
+    ],
+    "type": "exact"
+  },
+  {
+    "question": "Which command views .dvi files under X Window System?",
+    "pages": [
+      7
+    ],
+    "expect": [
+      "xdvi"
+    ],
+    "type": "exact"
+  },
+  {
+    "question": "Where is the pdfTeX manual in the tetex distribution?",
+    "pages": [
+      7
+    ],
+    "expect": [
+      "doc/pdftex/manual.pdf"
+    ],
+    "type": "exact"
+  },
+  {
+    "question": "What example shows a dash used between numbers?",
+    "pages": [
+      8
+    ],
+    "expect": [
+      "2–22",
+      "2-22"
+    ],
+    "type": "fact"
+  },
+  {
+    "question": "Give an example of a word that uses the short dash inside it.",
+    "pages": [
+      8
+    ],
+    "expect": [
+      "home-page",
+      "X-rated"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "question": "Which package documentation explains other ways to type national characters?",
+    "pages": [
+      8
+    ],
+    "expect": [
+      "inputenc"
+    ],
+    "type": "exact"
+  },
+  {
+    "question": "Which chapter of lshort2e.dvi has more math examples?",
+    "pages": [
+      9
+    ],
+    "expect": [
+      "chapter 3",
+      "3"
+    ],
+    "type": "exact"
+  },
+  {
+    "question": "Which font weight is the default?",
+    "pages": [
+      9
+    ],
+    "expect": [
+      "medium"
+    ],
+    "type": "fact"
+  },
+  {
+    "question": "What is the biggest font size listed?",
+    "pages": [
+      10
+    ],
+    "expect": [
+      "huge"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "question": "What is the price of Adobe Acrobat?",
+    "pages": [],
+    "expect": [],
+    "type": "unanswerable"
+  },
+  {
+    "question": "How do I install LaTeX on Windows 11?",
+    "pages": [],
+    "expect": [],
+    "type": "unanswerable"
+  },
+  {
+    "question": "How do I create a bibliography with BibTeX?",
+    "pages": [],
+    "expect": [],
+    "type": "unanswerable"
+  },
+  {
+    "question": "What licence is this template released under?",
+    "pages": [],
+    "expect": [],
+    "type": "unanswerable"
+  },
+  {
+    "question": "What is the email address of the authors?",
+    "pages": [],
+    "expect": [],
+    "type": "unanswerable"
+  }
+]
