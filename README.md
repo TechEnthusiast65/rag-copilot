@@ -1,5 +1,6 @@
 # RAG Copilot: grounded multi-PDF Q&A
 
+**Live demo:** https://rag-copilot-five.vercel.app
 Ask questions about your PDFs and get answers with page citations. Click a citation to read the retrieved passage. If the documents don’t contain the answer, the app says so.
 
 ## Architecture
